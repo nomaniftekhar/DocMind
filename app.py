@@ -11,10 +11,10 @@ from rag import EMBED_MODEL, SUPPORTED, VectorStore, fetch_url, ocr_available
 
 APP_NAME = "DocMind"
 MODELS = {
-    "Llama 3.3 70B (best quality)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fastest)": "llama-3.1-8b-instant",
+    "openai/gpt-oss-120b": "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b": "openai/gpt-oss-20bt",
 }
-FAST_MODEL = "llama-3.1-8b-instant"
+FAST_MODEL = "openai/gpt-oss-20b"
 
 SYSTEM_PROMPT = (
     "You are DocMind, a personal assistant that answers questions using the user's own "
