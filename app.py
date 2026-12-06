@@ -8,8 +8,8 @@ from groq import Groq
 from rag import EMBED_MODEL, SUPPORTED, VectorStore
 
 MODELS = {
-    "Llama 3.3 70B (best quality)": "llama-3.3-70b-versatile",
-    "Llama 3.1 8B (fastest)": "llama-3.1-8b-instant",
+    "openai/gpt-oss-120b": "openai/gpt-oss-120b",
+    "openai/gpt-oss-20b": "openai/gpt-oss-20b",
 }
 
 SYSTEM_PROMPT = (
