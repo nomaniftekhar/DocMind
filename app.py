@@ -13,7 +13,7 @@ MODELS = {
      "openai/gpt-oss-120b": "openai/gpt-oss-120b",
     "openai/gpt-oss-20b": "openai/gpt-oss-20b",
 }
-FAST_MODEL = "llama-3.1-8b-instant"
+FAST_MODEL = "openai/gpt-oss-120b"
 
 SYSTEM_PROMPT = (
     "You are DocMind, a personal assistant that answers questions using the user's own "
