@@ -1,4 +1,0 @@
-[
-  {"question": "When is the invoice due?", "source": "invoice.pdf", "contains": "due"},
-  {"question": "What does the rover detect?", "contains": "debris"}
-]
