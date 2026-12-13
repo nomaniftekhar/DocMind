@@ -1,9 +1,0 @@
-[theme]
-primaryColor = "#0F766E"
-font = "sans serif"
-
-[server]
-maxUploadSize = 50
-
-[browser]
-gatherUsageStats = false
